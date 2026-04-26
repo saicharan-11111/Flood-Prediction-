@@ -1,0 +1,82 @@
+{
+  "best_model": "Random Forest",
+  "feature_columns": [
+    "Temperature",
+    "Relative_Humidity",
+    "Rainfall",
+    "Wind_Speed",
+    "Cloud_Coverage",
+    "Water_Level"
+  ],
+  "results": {
+    "Random Forest": {
+      "accuracy": 0.9664,
+      "precision": 0.9086,
+      "recall": 0.9262,
+      "f1_score": 0.9173,
+      "roc_auc": 0.9928,
+      "cv_mean": 0.9641,
+      "cv_std": 0.0045
+    },
+    "Logistic Regression": {
+      "accuracy": 0.9382,
+      "precision": 0.8657,
+      "recall": 0.8196,
+      "f1_score": 0.842,
+      "roc_auc": 0.9815,
+      "cv_mean": 0.9386,
+      "cv_std": 0.0019
+    },
+    "Decision Tree": {
+      "accuracy": 0.9564,
+      "precision": 0.8775,
+      "recall": 0.9104,
+      "f1_score": 0.8936,
+      "roc_auc": 0.9724,
+      "cv_mean": 0.9519,
+      "cv_std": 0.0051
+    }
+  },
+  "dataset_info": {
+    "total_rows": 20544,
+    "train_rows": 16435,
+    "test_rows": 4109,
+    "features": 6,
+    "flood_rate": 20.11
+  },
+  "station_mapping": {
+    "Barisal": 0,
+    "Bhola": 1,
+    "Bogra": 2,
+    "Chandpur": 3,
+    "Chittagong (City-Ambagan)": 4,
+    "Chittagong (IAP-Patenga)": 5,
+    "Comilla": 6,
+    "Cox's Bazar": 7,
+    "Dhaka": 8,
+    "Dinajpur": 9,
+    "Faridpur": 10,
+    "Feni": 11,
+    "Hatiya": 12,
+    "Ishurdi": 13,
+    "Jessore": 14,
+    "Khepupara": 15,
+    "Khulna": 16,
+    "Kutubdia": 17,
+    "Madaripur": 18,
+    "Maijdee Court": 19,
+    "Mongla": 20,
+    "Mymensingh": 21,
+    "Patuakhali": 22,
+    "Rajshahi": 23,
+    "Rangamati": 24,
+    "Rangpur": 25,
+    "Sandwip": 26,
+    "Satkhira": 27,
+    "Sitakunda": 28,
+    "Srimangal": 29,
+    "Sylhet": 30,
+    "Tangail": 31,
+    "Teknaf": 32
+  }
+}

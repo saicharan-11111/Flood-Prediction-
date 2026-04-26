@@ -1,0 +1,1523 @@
+[
+  {
+    "prediction": 1,
+    "probability": 0.984,
+    "risk_level": "CRITICAL",
+    "risk_color": "#ff1744",
+    "flood": true,
+    "city": "Mumbai",
+    "features_used": {
+      "Max_Temp": 34.0,
+      "Min_Temp": 25.0,
+      "Rainfall": 300.0,
+      "Relative_Humidity": 85.0,
+      "Wind_Speed": 1.5,
+      "Cloud_Coverage": 5.0,
+      "Bright_Sunshine": 4.0,
+      "LATITUDE": 19.076,
+      "LONGITUDE": 72.877,
+      "ALT": 14,
+      "Month": 7,
+      "Station_Encoded": 0
+    },
+    "timestamp": "2026-04-15T14:34:18.036438",
+    "alert": true
+  },
+  {
+    "prediction": 0,
+    "probability": 0.0,
+    "risk_level": "LOW",
+    "risk_color": "#00e676",
+    "flood": false,
+    "city": "Mumbai",
+    "weather": {
+      "city": "Mumbai",
+      "temperature": 34.03,
+      "temp_max": 34.03,
+      "temp_min": 31.98,
+      "humidity": 52,
+      "wind_speed": 7.2,
+      "clouds": 0.0,
+      "rainfall": 0,
+      "description": "smoke",
+      "icon": "50d",
+      "lat": 19.076,
+      "lon": 72.877,
+      "timestamp": "2026-04-15T14:34:26.676305"
+    },
+    "features_used": {
+      "Max_Temp": 34.03,
+      "Min_Temp": 31.98,
+      "Rainfall": 0,
+      "Relative_Humidity": 52,
+      "Wind_Speed": 7.2,
+      "Cloud_Coverage": 0.0,
+      "Bright_Sunshine": 10.0,
+      "LATITUDE": 19.076,
+      "LONGITUDE": 72.877,
+      "ALT": 14,
+      "Month": 4,
+      "Station_Encoded": 0
+    },
+    "timestamp": "2026-04-15T14:34:26.683831",
+    "alert": false
+  },
+  {
+    "prediction": 0,
+    "probability": 0.0,
+    "risk_level": "LOW",
+    "risk_color": "#00e676",
+    "flood": false,
+    "city": "Mumbai",
+    "weather": {
+      "city": "Mumbai",
+      "temperature": 34.03,
+      "temp_max": 34.03,
+      "temp_min": 31.98,
+      "humidity": 52,
+      "wind_speed": 7.2,
+      "clouds": 0.0,
+      "rainfall": 0,
+      "description": "smoke",
+      "icon": "50d",
+      "lat": 19.076,
+      "lon": 72.877,
+      "timestamp": "2026-04-15T14:34:53.855260"
+    },
+    "features_used": {
+      "Max_Temp": 34.03,
+      "Min_Temp": 31.98,
+      "Rainfall": 0,
+      "Relative_Humidity": 52,
+      "Wind_Speed": 7.2,
+      "Cloud_Coverage": 0.0,
+      "Bright_Sunshine": 10.0,
+      "LATITUDE": 19.076,
+      "LONGITUDE": 72.877,
+      "ALT": 14,
+      "Month": 4,
+      "Station_Encoded": 0
+    },
+    "timestamp": "2026-04-15T14:34:53.879445",
+    "alert": false
+  },
+  {
+    "prediction": 0,
+    "probability": 0.0001,
+    "risk_level": "LOW",
+    "risk_color": "#00e676",
+    "flood": false,
+    "city": "Hyderabad",
+    "weather": {
+      "city": "Hyderabad",
+      "temperature": 38.19,
+      "temp_max": 38.68,
+      "temp_min": 38.19,
+      "humidity": 19,
+      "wind_speed": 4.12,
+      "clouds": 3.2,
+      "rainfall": 0,
+      "description": "scattered clouds",
+      "icon": "03d",
+      "lat": 17.360589,
+      "lon": 78.4740613,
+      "timestamp": "2026-04-15T14:35:05.760114"
+    },
+    "features_used": {
+      "Max_Temp": 38.68,
+      "Min_Temp": 38.19,
+      "Rainfall": 0,
+      "Relative_Humidity": 19,
+      "Wind_Speed": 4.12,
+      "Cloud_Coverage": 3.2,
+      "Bright_Sunshine": 6.8,
+      "LATITUDE": 17.360589,
+      "LONGITUDE": 78.4740613,
+      "ALT": 14,
+      "Month": 4,
+      "Station_Encoded": 0
+    },
+    "timestamp": "2026-04-15T14:35:05.777596",
+    "alert": false
+  },
+  {
+    "prediction": 1,
+    "probability": 0.984,
+    "risk_level": "CRITICAL",
+    "risk_color": "#ff1744",
+    "flood": true,
+    "city": "Mumbai",
+    "features_used": {
+      "Max_Temp": 34.0,
+      "Min_Temp": 25.0,
+      "Rainfall": 300.0,
+      "Relative_Humidity": 85.0,
+      "Wind_Speed": 1.5,
+      "Cloud_Coverage": 5.0,
+      "Bright_Sunshine": 4.0,
+      "LATITUDE": 19.076,
+      "LONGITUDE": 72.877,
+      "ALT": 14,
+      "Month": 7,
+      "Station_Encoded": 0
+    },
+    "timestamp": "2026-04-15T14:36:56.526024",
+    "alert": true
+  },
+  {
+    "prediction": 0,
+    "probability": 0.0,
+    "risk_level": "LOW",
+    "risk_color": "#00e676",
+    "flood": false,
+    "city": "Mumbai",
+    "weather": {
+      "city": "Mumbai",
+      "temperature": 34.03,
+      "temp_max": 34.03,
+      "temp_min": 31.98,
+      "humidity": 52,
+      "wind_speed": 7.2,
+      "clouds": 0.0,
+      "rainfall": 0,
+      "description": "smoke",
+      "icon": "50d",
+      "lat": 19.076,
+      "lon": 72.877,
+      "timestamp": "2026-04-15T14:37:08.796444"
+    },
+    "features_used": {
+      "Max_Temp": 34.03,
+      "Min_Temp": 31.98,
+      "Rainfall": 0,
+      "Relative_Humidity": 52,
+      "Wind_Speed": 7.2,
+      "Cloud_Coverage": 0.0,
+      "Bright_Sunshine": 10.0,
+      "LATITUDE": 19.076,
+      "LONGITUDE": 72.877,
+      "ALT": 14,
+      "Month": 4,
+      "Station_Encoded": 0
+    },
+    "timestamp": "2026-04-15T14:37:08.816466",
+    "alert": false
+  },
+  {
+    "prediction": 0,
+    "probability": 0.0003,
+    "risk_level": "LOW",
+    "risk_color": "#00e676",
+    "flood": false,
+    "city": "Assam",
+    "weather": {
+      "city": "Assam",
+      "temperature": 24.7,
+      "temp_max": 24.7,
+      "temp_min": 24.7,
+      "humidity": 76,
+      "wind_speed": 1.96,
+      "clouds": 6.96,
+      "rainfall": 0,
+      "description": "overcast clouds",
+      "icon": "04d",
+      "lat": 3.1583323,
+      "lon": 11.6427835,
+      "timestamp": "2026-04-15T14:37:23.300842"
+    },
+    "features_used": {
+      "Max_Temp": 24.7,
+      "Min_Temp": 24.7,
+      "Rainfall": 0,
+      "Relative_Humidity": 76,
+      "Wind_Speed": 1.96,
+      "Cloud_Coverage": 6.96,
+      "Bright_Sunshine": 3.04,
+      "LATITUDE": 3.1583323,
+      "LONGITUDE": 11.6427835,
+      "ALT": 14,
+      "Month": 4,
+      "Station_Encoded": 0
+    },
+    "timestamp": "2026-04-15T14:37:23.323586",
+    "alert": false
+  },
+  {
+    "prediction": 0,
+    "probability": 0.0,
+    "risk_level": "LOW",
+    "risk_color": "#00e676",
+    "flood": false,
+    "city": "Hyderabad",
+    "features_used": {
+      "Temperature": 30.0,
+      "Relative_Humidity": 70.0,
+      "Rainfall": 100.0,
+      "Wind_Speed": 10.0,
+      "Cloud_Coverage": 4.0,
+      "Water_Level": 0.0
+    },
+    "timestamp": "2026-04-19T17:24:11.912975",
+    "alert": false
+  },
+  {
+    "prediction": 0,
+    "probability": 0.0,
+    "risk_level": "LOW",
+    "risk_color": "#00e676",
+    "flood": false,
+    "city": "Hyderabad",
+    "features_used": {
+      "Temperature": 35.0,
+      "Relative_Humidity": 40.0,
+      "Rainfall": 0.0,
+      "Wind_Speed": 5.0,
+      "Cloud_Coverage": 3.0,
+      "Water_Level": 0.0
+    },
+    "timestamp": "2026-04-19T17:24:40.614689",
+    "alert": false
+  },
+  {
+    "prediction": 0,
+    "probability": 0.0077,
+    "risk_level": "LOW",
+    "risk_color": "#00e676",
+    "flood": false,
+    "city": "Hyderabad",
+    "features_used": {
+      "Temperature": 35.0,
+      "Relative_Humidity": 40.0,
+      "Rainfall": 275.0,
+      "Wind_Speed": 5.0,
+      "Cloud_Coverage": 3.0,
+      "Water_Level": 0.0
+    },
+    "timestamp": "2026-04-19T17:24:47.373293",
+    "alert": false
+  },
+  {
+    "prediction": 0,
+    "probability": 0.0107,
+    "risk_level": "LOW",
+    "risk_color": "#00e676",
+    "flood": false,
+    "city": "Hyderabad",
+    "features_used": {
+      "Temperature": 27.5,
+      "Relative_Humidity": 40.0,
+      "Rainfall": 275.0,
+      "Wind_Speed": 5.0,
+      "Cloud_Coverage": 3.0,
+      "Water_Level": 41.0
+    },
+    "timestamp": "2026-04-19T17:24:56.165756",
+    "alert": false
+  },
+  {
+    "prediction": 0,
+    "probability": 0.0107,
+    "risk_level": "LOW",
+    "risk_color": "#00e676",
+    "flood": false,
+    "city": "Hyderabad",
+    "features_used": {
+      "Temperature": 27.5,
+      "Relative_Humidity": 40.0,
+      "Rainfall": 275.0,
+      "Wind_Speed": 5.0,
+      "Cloud_Coverage": 3.0,
+      "Water_Level": 41.0
+    },
+    "timestamp": "2026-04-19T17:24:58.170646",
+    "alert": false
+  },
+  {
+    "prediction": 0,
+    "probability": 0.227,
+    "risk_level": "LOW",
+    "risk_color": "#00e676",
+    "flood": false,
+    "city": "Hyderabad",
+    "features_used": {
+      "Temperature": 27.5,
+      "Relative_Humidity": 40.0,
+      "Rainfall": 275.0,
+      "Wind_Speed": 5.0,
+      "Cloud_Coverage": 3.0,
+      "Water_Level": 102.0
+    },
+    "timestamp": "2026-04-19T17:25:01.946848",
+    "alert": false
+  },
+  {
+    "prediction": 1,
+    "probability": 0.7016,
+    "risk_level": "HIGH",
+    "risk_color": "#ff9100",
+    "flood": true,
+    "city": "Hyderabad",
+    "features_used": {
+      "Temperature": 27.5,
+      "Relative_Humidity": 40.0,
+      "Rainfall": 415.0,
+      "Wind_Speed": 5.0,
+      "Cloud_Coverage": 3.0,
+      "Water_Level": 102.0
+    },
+    "timestamp": "2026-04-19T17:25:08.346571",
+    "alert": true
+  },
+  {
+    "prediction": 0,
+    "probability": 0.0,
+    "risk_level": "LOW",
+    "risk_color": "#00e676",
+    "flood": false,
+    "city": "Hyderabad",
+    "features_used": {
+      "Temperature": 35.0,
+      "Relative_Humidity": 40.0,
+      "Rainfall": 0.0,
+      "Wind_Speed": 5.0,
+      "Cloud_Coverage": 3.0,
+      "Water_Level": 0.0
+    },
+    "timestamp": "2026-04-19T17:25:19.418366",
+    "alert": false
+  },
+  {
+    "prediction": 0,
+    "probability": 0.0,
+    "risk_level": "LOW",
+    "risk_color": "#00e676",
+    "flood": false,
+    "city": "Barisal",
+    "features_used": {
+      "Temperature": 30.0,
+      "Relative_Humidity": 70.0,
+      "Rainfall": 100.0,
+      "Wind_Speed": 10.0,
+      "Cloud_Coverage": 4.0,
+      "Water_Level": 0.0
+    },
+    "timestamp": "2026-04-19T17:59:10.268932",
+    "alert": false
+  },
+  {
+    "prediction": 0,
+    "probability": 0.0,
+    "risk_level": "LOW",
+    "risk_color": "#00e676",
+    "flood": false,
+    "city": "Bhola",
+    "features_used": {
+      "Temperature": 30.0,
+      "Relative_Humidity": 70.0,
+      "Rainfall": 100.0,
+      "Wind_Speed": 10.0,
+      "Cloud_Coverage": 4.0,
+      "Water_Level": 0.0
+    },
+    "timestamp": "2026-04-19T17:59:10.450988",
+    "alert": false
+  },
+  {
+    "prediction": 0,
+    "probability": 0.0,
+    "risk_level": "LOW",
+    "risk_color": "#00e676",
+    "flood": false,
+    "city": "Bogra",
+    "features_used": {
+      "Temperature": 30.0,
+      "Relative_Humidity": 70.0,
+      "Rainfall": 100.0,
+      "Wind_Speed": 10.0,
+      "Cloud_Coverage": 4.0,
+      "Water_Level": 0.0
+    },
+    "timestamp": "2026-04-19T17:59:11.003990",
+    "alert": false
+  },
+  {
+    "prediction": 0,
+    "probability": 0.0,
+    "risk_level": "LOW",
+    "risk_color": "#00e676",
+    "flood": false,
+    "city": "Chandpur",
+    "features_used": {
+      "Temperature": 30.0,
+      "Relative_Humidity": 70.0,
+      "Rainfall": 100.0,
+      "Wind_Speed": 10.0,
+      "Cloud_Coverage": 4.0,
+      "Water_Level": 0.0
+    },
+    "timestamp": "2026-04-19T17:59:11.219447",
+    "alert": false
+  },
+  {
+    "prediction": 0,
+    "probability": 0.0,
+    "risk_level": "LOW",
+    "risk_color": "#00e676",
+    "flood": false,
+    "city": "Chittagong",
+    "features_used": {
+      "Temperature": 30.0,
+      "Relative_Humidity": 70.0,
+      "Rainfall": 100.0,
+      "Wind_Speed": 10.0,
+      "Cloud_Coverage": 4.0,
+      "Water_Level": 0.0
+    },
+    "timestamp": "2026-04-19T17:59:11.515033",
+    "alert": false
+  },
+  {
+    "prediction": 0,
+    "probability": 0.0,
+    "risk_level": "LOW",
+    "risk_color": "#00e676",
+    "flood": false,
+    "city": "Comilla",
+    "features_used": {
+      "Temperature": 30.0,
+      "Relative_Humidity": 70.0,
+      "Rainfall": 100.0,
+      "Wind_Speed": 10.0,
+      "Cloud_Coverage": 4.0,
+      "Water_Level": 0.0
+    },
+    "timestamp": "2026-04-19T17:59:11.827099",
+    "alert": false
+  },
+  {
+    "prediction": 0,
+    "probability": 0.0,
+    "risk_level": "LOW",
+    "risk_color": "#00e676",
+    "flood": false,
+    "city": "Coxs Bazar",
+    "features_used": {
+      "Temperature": 30.0,
+      "Relative_Humidity": 70.0,
+      "Rainfall": 100.0,
+      "Wind_Speed": 10.0,
+      "Cloud_Coverage": 4.0,
+      "Water_Level": 0.0
+    },
+    "timestamp": "2026-04-19T17:59:12.363201",
+    "alert": false
+  },
+  {
+    "prediction": 0,
+    "probability": 0.0,
+    "risk_level": "LOW",
+    "risk_color": "#00e676",
+    "flood": false,
+    "city": "Dhaka",
+    "features_used": {
+      "Temperature": 30.0,
+      "Relative_Humidity": 70.0,
+      "Rainfall": 100.0,
+      "Wind_Speed": 10.0,
+      "Cloud_Coverage": 4.0,
+      "Water_Level": 0.0
+    },
+    "timestamp": "2026-04-19T17:59:12.808060",
+    "alert": false
+  },
+  {
+    "prediction": 0,
+    "probability": 0.0,
+    "risk_level": "LOW",
+    "risk_color": "#00e676",
+    "flood": false,
+    "city": "Dinajpur",
+    "features_used": {
+      "Temperature": 30.0,
+      "Relative_Humidity": 70.0,
+      "Rainfall": 100.0,
+      "Wind_Speed": 10.0,
+      "Cloud_Coverage": 4.0,
+      "Water_Level": 0.0
+    },
+    "timestamp": "2026-04-19T17:59:13.232422",
+    "alert": false
+  },
+  {
+    "prediction": 0,
+    "probability": 0.0,
+    "risk_level": "LOW",
+    "risk_color": "#00e676",
+    "flood": false,
+    "city": "Faridpur",
+    "features_used": {
+      "Temperature": 30.0,
+      "Relative_Humidity": 70.0,
+      "Rainfall": 100.0,
+      "Wind_Speed": 10.0,
+      "Cloud_Coverage": 4.0,
+      "Water_Level": 0.0
+    },
+    "timestamp": "2026-04-19T17:59:13.640606",
+    "alert": false
+  },
+  {
+    "prediction": 0,
+    "probability": 0.0,
+    "risk_level": "LOW",
+    "risk_color": "#00e676",
+    "flood": false,
+    "city": "Hatiya",
+    "features_used": {
+      "Temperature": 30.0,
+      "Relative_Humidity": 70.0,
+      "Rainfall": 100.0,
+      "Wind_Speed": 10.0,
+      "Cloud_Coverage": 4.0,
+      "Water_Level": 0.0
+    },
+    "timestamp": "2026-04-19T17:59:14.115215",
+    "alert": false
+  },
+  {
+    "prediction": 0,
+    "probability": 0.0,
+    "risk_level": "LOW",
+    "risk_color": "#00e676",
+    "flood": false,
+    "city": "Ishurdi",
+    "features_used": {
+      "Temperature": 30.0,
+      "Relative_Humidity": 70.0,
+      "Rainfall": 100.0,
+      "Wind_Speed": 10.0,
+      "Cloud_Coverage": 4.0,
+      "Water_Level": 0.0
+    },
+    "timestamp": "2026-04-19T17:59:14.582125",
+    "alert": false
+  },
+  {
+    "prediction": 0,
+    "probability": 0.0,
+    "risk_level": "LOW",
+    "risk_color": "#00e676",
+    "flood": false,
+    "city": "Jessore",
+    "features_used": {
+      "Temperature": 30.0,
+      "Relative_Humidity": 70.0,
+      "Rainfall": 100.0,
+      "Wind_Speed": 10.0,
+      "Cloud_Coverage": 4.0,
+      "Water_Level": 0.0
+    },
+    "timestamp": "2026-04-19T17:59:14.778721",
+    "alert": false
+  },
+  {
+    "prediction": 0,
+    "probability": 0.0,
+    "risk_level": "LOW",
+    "risk_color": "#00e676",
+    "flood": false,
+    "city": "Khulna",
+    "features_used": {
+      "Temperature": 30.0,
+      "Relative_Humidity": 70.0,
+      "Rainfall": 100.0,
+      "Wind_Speed": 10.0,
+      "Cloud_Coverage": 4.0,
+      "Water_Level": 0.0
+    },
+    "timestamp": "2026-04-19T17:59:15.082081",
+    "alert": false
+  },
+  {
+    "prediction": 0,
+    "probability": 0.0,
+    "risk_level": "LOW",
+    "risk_color": "#00e676",
+    "flood": false,
+    "city": "Kutubdia",
+    "features_used": {
+      "Temperature": 30.0,
+      "Relative_Humidity": 70.0,
+      "Rainfall": 100.0,
+      "Wind_Speed": 10.0,
+      "Cloud_Coverage": 4.0,
+      "Water_Level": 0.0
+    },
+    "timestamp": "2026-04-19T17:59:15.622085",
+    "alert": false
+  },
+  {
+    "prediction": 0,
+    "probability": 0.0,
+    "risk_level": "LOW",
+    "risk_color": "#00e676",
+    "flood": false,
+    "city": "Madaripur",
+    "features_used": {
+      "Temperature": 30.0,
+      "Relative_Humidity": 70.0,
+      "Rainfall": 100.0,
+      "Wind_Speed": 10.0,
+      "Cloud_Coverage": 4.0,
+      "Water_Level": 0.0
+    },
+    "timestamp": "2026-04-19T17:59:15.872118",
+    "alert": false
+  },
+  {
+    "prediction": 0,
+    "probability": 0.0,
+    "risk_level": "LOW",
+    "risk_color": "#00e676",
+    "flood": false,
+    "city": "Maijdee Court",
+    "features_used": {
+      "Temperature": 30.0,
+      "Relative_Humidity": 70.0,
+      "Rainfall": 100.0,
+      "Wind_Speed": 10.0,
+      "Cloud_Coverage": 4.0,
+      "Water_Level": 0.0
+    },
+    "timestamp": "2026-04-19T17:59:16.150412",
+    "alert": false
+  },
+  {
+    "prediction": 0,
+    "probability": 0.0,
+    "risk_level": "LOW",
+    "risk_color": "#00e676",
+    "flood": false,
+    "city": "Mongla",
+    "features_used": {
+      "Temperature": 30.0,
+      "Relative_Humidity": 70.0,
+      "Rainfall": 100.0,
+      "Wind_Speed": 10.0,
+      "Cloud_Coverage": 4.0,
+      "Water_Level": 0.0
+    },
+    "timestamp": "2026-04-19T17:59:16.549560",
+    "alert": false
+  },
+  {
+    "prediction": 0,
+    "probability": 0.0,
+    "risk_level": "LOW",
+    "risk_color": "#00e676",
+    "flood": false,
+    "city": "Mymensingh",
+    "features_used": {
+      "Temperature": 30.0,
+      "Relative_Humidity": 70.0,
+      "Rainfall": 100.0,
+      "Wind_Speed": 10.0,
+      "Cloud_Coverage": 4.0,
+      "Water_Level": 0.0
+    },
+    "timestamp": "2026-04-19T17:59:17.055328",
+    "alert": false
+  },
+  {
+    "prediction": 0,
+    "probability": 0.0,
+    "risk_level": "LOW",
+    "risk_color": "#00e676",
+    "flood": false,
+    "city": "Patuakhali",
+    "features_used": {
+      "Temperature": 30.0,
+      "Relative_Humidity": 70.0,
+      "Rainfall": 100.0,
+      "Wind_Speed": 10.0,
+      "Cloud_Coverage": 4.0,
+      "Water_Level": 0.0
+    },
+    "timestamp": "2026-04-19T17:59:17.307460",
+    "alert": false
+  },
+  {
+    "prediction": 0,
+    "probability": 0.0,
+    "risk_level": "LOW",
+    "risk_color": "#00e676",
+    "flood": false,
+    "city": "Rajshahi",
+    "features_used": {
+      "Temperature": 30.0,
+      "Relative_Humidity": 70.0,
+      "Rainfall": 100.0,
+      "Wind_Speed": 10.0,
+      "Cloud_Coverage": 4.0,
+      "Water_Level": 0.0
+    },
+    "timestamp": "2026-04-19T17:59:17.584442",
+    "alert": false
+  },
+  {
+    "prediction": 0,
+    "probability": 0.0,
+    "risk_level": "LOW",
+    "risk_color": "#00e676",
+    "flood": false,
+    "city": "Rangamati",
+    "features_used": {
+      "Temperature": 30.0,
+      "Relative_Humidity": 70.0,
+      "Rainfall": 100.0,
+      "Wind_Speed": 10.0,
+      "Cloud_Coverage": 4.0,
+      "Water_Level": 0.0
+    },
+    "timestamp": "2026-04-19T17:59:17.822502",
+    "alert": false
+  },
+  {
+    "prediction": 0,
+    "probability": 0.0,
+    "risk_level": "LOW",
+    "risk_color": "#00e676",
+    "flood": false,
+    "city": "Rangpur",
+    "features_used": {
+      "Temperature": 30.0,
+      "Relative_Humidity": 70.0,
+      "Rainfall": 100.0,
+      "Wind_Speed": 10.0,
+      "Cloud_Coverage": 4.0,
+      "Water_Level": 0.0
+    },
+    "timestamp": "2026-04-19T17:59:18.096150",
+    "alert": false
+  },
+  {
+    "prediction": 0,
+    "probability": 0.0,
+    "risk_level": "LOW",
+    "risk_color": "#00e676",
+    "flood": false,
+    "city": "Sandwip",
+    "features_used": {
+      "Temperature": 30.0,
+      "Relative_Humidity": 70.0,
+      "Rainfall": 100.0,
+      "Wind_Speed": 10.0,
+      "Cloud_Coverage": 4.0,
+      "Water_Level": 0.0
+    },
+    "timestamp": "2026-04-19T17:59:18.337025",
+    "alert": false
+  },
+  {
+    "prediction": 0,
+    "probability": 0.0,
+    "risk_level": "LOW",
+    "risk_color": "#00e676",
+    "flood": false,
+    "city": "Satkhira",
+    "features_used": {
+      "Temperature": 30.0,
+      "Relative_Humidity": 70.0,
+      "Rainfall": 100.0,
+      "Wind_Speed": 10.0,
+      "Cloud_Coverage": 4.0,
+      "Water_Level": 0.0
+    },
+    "timestamp": "2026-04-19T17:59:18.628944",
+    "alert": false
+  },
+  {
+    "prediction": 0,
+    "probability": 0.0,
+    "risk_level": "LOW",
+    "risk_color": "#00e676",
+    "flood": false,
+    "city": "Sitakunda",
+    "features_used": {
+      "Temperature": 30.0,
+      "Relative_Humidity": 70.0,
+      "Rainfall": 100.0,
+      "Wind_Speed": 10.0,
+      "Cloud_Coverage": 4.0,
+      "Water_Level": 0.0
+    },
+    "timestamp": "2026-04-19T17:59:19.110311",
+    "alert": false
+  },
+  {
+    "prediction": 0,
+    "probability": 0.0,
+    "risk_level": "LOW",
+    "risk_color": "#00e676",
+    "flood": false,
+    "city": "Srimangal",
+    "features_used": {
+      "Temperature": 30.0,
+      "Relative_Humidity": 70.0,
+      "Rainfall": 100.0,
+      "Wind_Speed": 10.0,
+      "Cloud_Coverage": 4.0,
+      "Water_Level": 0.0
+    },
+    "timestamp": "2026-04-19T17:59:19.313658",
+    "alert": false
+  },
+  {
+    "prediction": 0,
+    "probability": 0.0,
+    "risk_level": "LOW",
+    "risk_color": "#00e676",
+    "flood": false,
+    "city": "Sylhet",
+    "features_used": {
+      "Temperature": 30.0,
+      "Relative_Humidity": 70.0,
+      "Rainfall": 100.0,
+      "Wind_Speed": 10.0,
+      "Cloud_Coverage": 4.0,
+      "Water_Level": 0.0
+    },
+    "timestamp": "2026-04-19T17:59:19.840404",
+    "alert": false
+  },
+  {
+    "prediction": 0,
+    "probability": 0.0,
+    "risk_level": "LOW",
+    "risk_color": "#00e676",
+    "flood": false,
+    "city": "Teknaf",
+    "features_used": {
+      "Temperature": 30.0,
+      "Relative_Humidity": 70.0,
+      "Rainfall": 100.0,
+      "Wind_Speed": 10.0,
+      "Cloud_Coverage": 4.0,
+      "Water_Level": 0.0
+    },
+    "timestamp": "2026-04-19T17:59:20.122390",
+    "alert": false
+  },
+  {
+    "prediction": 0,
+    "probability": 0.0,
+    "risk_level": "LOW",
+    "risk_color": "#00e676",
+    "flood": false,
+    "city": "Mumbai",
+    "features_used": {
+      "Temperature": 30.0,
+      "Relative_Humidity": 70.0,
+      "Rainfall": 100.0,
+      "Wind_Speed": 10.0,
+      "Cloud_Coverage": 4.0,
+      "Water_Level": 0.0
+    },
+    "timestamp": "2026-04-19T17:59:20.657019",
+    "alert": false
+  },
+  {
+    "prediction": 0,
+    "probability": 0.0,
+    "risk_level": "LOW",
+    "risk_color": "#00e676",
+    "flood": false,
+    "city": "Delhi",
+    "features_used": {
+      "Temperature": 30.0,
+      "Relative_Humidity": 70.0,
+      "Rainfall": 100.0,
+      "Wind_Speed": 10.0,
+      "Cloud_Coverage": 4.0,
+      "Water_Level": 0.0
+    },
+    "timestamp": "2026-04-19T17:59:20.897673",
+    "alert": false
+  },
+  {
+    "prediction": 0,
+    "probability": 0.0,
+    "risk_level": "LOW",
+    "risk_color": "#00e676",
+    "flood": false,
+    "city": "Kolkata",
+    "features_used": {
+      "Temperature": 30.0,
+      "Relative_Humidity": 70.0,
+      "Rainfall": 100.0,
+      "Wind_Speed": 10.0,
+      "Cloud_Coverage": 4.0,
+      "Water_Level": 0.0
+    },
+    "timestamp": "2026-04-19T17:59:21.521985",
+    "alert": false
+  },
+  {
+    "prediction": 0,
+    "probability": 0.0,
+    "risk_level": "LOW",
+    "risk_color": "#00e676",
+    "flood": false,
+    "city": "Chennai",
+    "features_used": {
+      "Temperature": 30.0,
+      "Relative_Humidity": 70.0,
+      "Rainfall": 100.0,
+      "Wind_Speed": 10.0,
+      "Cloud_Coverage": 4.0,
+      "Water_Level": 0.0
+    },
+    "timestamp": "2026-04-19T17:59:21.709559",
+    "alert": false
+  },
+  {
+    "prediction": 0,
+    "probability": 0.0,
+    "risk_level": "LOW",
+    "risk_color": "#00e676",
+    "flood": false,
+    "city": "Hyderabad",
+    "features_used": {
+      "Temperature": 36.0,
+      "Relative_Humidity": 37.0,
+      "Rainfall": 0.0,
+      "Wind_Speed": 4.0,
+      "Cloud_Coverage": 3.0,
+      "Water_Level": 0.0
+    },
+    "timestamp": "2026-04-19T18:10:34.608309",
+    "alert": false
+  },
+  {
+    "prediction": 0,
+    "probability": 0.0,
+    "risk_level": "LOW",
+    "risk_color": "#00e676",
+    "flood": false,
+    "city": "Mumbai",
+    "features_used": {
+      "Temperature": 30.0,
+      "Relative_Humidity": 70.0,
+      "Rainfall": 100.0,
+      "Wind_Speed": 10.0,
+      "Cloud_Coverage": 4.0,
+      "Water_Level": 0.0
+    },
+    "timestamp": "2026-04-23T11:28:52.094796",
+    "alert": false
+  },
+  {
+    "prediction": 0,
+    "probability": 0.0,
+    "risk_level": "LOW",
+    "risk_color": "#00e676",
+    "flood": false,
+    "city": "Mumbai",
+    "features_used": {
+      "Temperature": 36.0,
+      "Relative_Humidity": 28.0,
+      "Rainfall": 0.0,
+      "Wind_Speed": 5.0,
+      "Cloud_Coverage": 0.0,
+      "Water_Level": 0.0
+    },
+    "timestamp": "2026-04-23T11:29:32.290420",
+    "alert": false
+  },
+  {
+    "prediction": 0,
+    "probability": 0.0,
+    "risk_level": "LOW",
+    "risk_color": "#00e676",
+    "flood": false,
+    "city": "Mumbai",
+    "features_used": {
+      "Temperature": 30.0,
+      "Relative_Humidity": 70.0,
+      "Rainfall": 100.0,
+      "Wind_Speed": 10.0,
+      "Cloud_Coverage": 4.0,
+      "Water_Level": 0.0
+    },
+    "timestamp": "2026-04-23T11:29:49.034117",
+    "alert": false
+  },
+  {
+    "prediction": 0,
+    "probability": 0.0,
+    "risk_level": "LOW",
+    "risk_color": "#00e676",
+    "flood": false,
+    "city": "Delhi",
+    "features_used": {
+      "Temperature": 30.0,
+      "Relative_Humidity": 70.0,
+      "Rainfall": 100.0,
+      "Wind_Speed": 10.0,
+      "Cloud_Coverage": 4.0,
+      "Water_Level": 0.0
+    },
+    "timestamp": "2026-04-23T11:29:49.418884",
+    "alert": false
+  },
+  {
+    "prediction": 0,
+    "probability": 0.0,
+    "risk_level": "LOW",
+    "risk_color": "#00e676",
+    "flood": false,
+    "city": "Kolkata",
+    "features_used": {
+      "Temperature": 30.0,
+      "Relative_Humidity": 70.0,
+      "Rainfall": 100.0,
+      "Wind_Speed": 10.0,
+      "Cloud_Coverage": 4.0,
+      "Water_Level": 0.0
+    },
+    "timestamp": "2026-04-23T11:29:49.815351",
+    "alert": false
+  },
+  {
+    "prediction": 0,
+    "probability": 0.0,
+    "risk_level": "LOW",
+    "risk_color": "#00e676",
+    "flood": false,
+    "city": "Chennai",
+    "features_used": {
+      "Temperature": 30.0,
+      "Relative_Humidity": 70.0,
+      "Rainfall": 100.0,
+      "Wind_Speed": 10.0,
+      "Cloud_Coverage": 4.0,
+      "Water_Level": 0.0
+    },
+    "timestamp": "2026-04-23T11:29:50.223874",
+    "alert": false
+  },
+  {
+    "prediction": 0,
+    "probability": 0.0,
+    "risk_level": "LOW",
+    "risk_color": "#00e676",
+    "flood": false,
+    "city": "Bengaluru",
+    "features_used": {
+      "Temperature": 30.0,
+      "Relative_Humidity": 70.0,
+      "Rainfall": 100.0,
+      "Wind_Speed": 10.0,
+      "Cloud_Coverage": 4.0,
+      "Water_Level": 0.0
+    },
+    "timestamp": "2026-04-23T11:29:50.619065",
+    "alert": false
+  },
+  {
+    "prediction": 0,
+    "probability": 0.0,
+    "risk_level": "LOW",
+    "risk_color": "#00e676",
+    "flood": false,
+    "city": "Hyderabad",
+    "features_used": {
+      "Temperature": 30.0,
+      "Relative_Humidity": 70.0,
+      "Rainfall": 100.0,
+      "Wind_Speed": 10.0,
+      "Cloud_Coverage": 4.0,
+      "Water_Level": 0.0
+    },
+    "timestamp": "2026-04-23T11:29:51.004477",
+    "alert": false
+  },
+  {
+    "prediction": 0,
+    "probability": 0.0,
+    "risk_level": "LOW",
+    "risk_color": "#00e676",
+    "flood": false,
+    "city": "Patna",
+    "features_used": {
+      "Temperature": 30.0,
+      "Relative_Humidity": 70.0,
+      "Rainfall": 100.0,
+      "Wind_Speed": 10.0,
+      "Cloud_Coverage": 4.0,
+      "Water_Level": 0.0
+    },
+    "timestamp": "2026-04-23T11:29:51.391730",
+    "alert": false
+  },
+  {
+    "prediction": 0,
+    "probability": 0.0,
+    "risk_level": "LOW",
+    "risk_color": "#00e676",
+    "flood": false,
+    "city": "Guwahati",
+    "features_used": {
+      "Temperature": 30.0,
+      "Relative_Humidity": 70.0,
+      "Rainfall": 100.0,
+      "Wind_Speed": 10.0,
+      "Cloud_Coverage": 4.0,
+      "Water_Level": 0.0
+    },
+    "timestamp": "2026-04-23T11:29:51.782531",
+    "alert": false
+  },
+  {
+    "prediction": 0,
+    "probability": 0.0,
+    "risk_level": "LOW",
+    "risk_color": "#00e676",
+    "flood": false,
+    "city": "Lucknow",
+    "features_used": {
+      "Temperature": 30.0,
+      "Relative_Humidity": 70.0,
+      "Rainfall": 100.0,
+      "Wind_Speed": 10.0,
+      "Cloud_Coverage": 4.0,
+      "Water_Level": 0.0
+    },
+    "timestamp": "2026-04-23T11:29:52.193696",
+    "alert": false
+  },
+  {
+    "prediction": 0,
+    "probability": 0.0,
+    "risk_level": "LOW",
+    "risk_color": "#00e676",
+    "flood": false,
+    "city": "Varanasi",
+    "features_used": {
+      "Temperature": 30.0,
+      "Relative_Humidity": 70.0,
+      "Rainfall": 100.0,
+      "Wind_Speed": 10.0,
+      "Cloud_Coverage": 4.0,
+      "Water_Level": 0.0
+    },
+    "timestamp": "2026-04-23T11:29:52.604830",
+    "alert": false
+  },
+  {
+    "prediction": 0,
+    "probability": 0.0,
+    "risk_level": "LOW",
+    "risk_color": "#00e676",
+    "flood": false,
+    "city": "Bhopal",
+    "features_used": {
+      "Temperature": 30.0,
+      "Relative_Humidity": 70.0,
+      "Rainfall": 100.0,
+      "Wind_Speed": 10.0,
+      "Cloud_Coverage": 4.0,
+      "Water_Level": 0.0
+    },
+    "timestamp": "2026-04-23T11:29:53.020284",
+    "alert": false
+  },
+  {
+    "prediction": 0,
+    "probability": 0.0,
+    "risk_level": "LOW",
+    "risk_color": "#00e676",
+    "flood": false,
+    "city": "Kochi",
+    "features_used": {
+      "Temperature": 30.0,
+      "Relative_Humidity": 70.0,
+      "Rainfall": 100.0,
+      "Wind_Speed": 10.0,
+      "Cloud_Coverage": 4.0,
+      "Water_Level": 0.0
+    },
+    "timestamp": "2026-04-23T11:29:53.576815",
+    "alert": false
+  },
+  {
+    "prediction": 0,
+    "probability": 0.0,
+    "risk_level": "LOW",
+    "risk_color": "#00e676",
+    "flood": false,
+    "city": "Surat",
+    "features_used": {
+      "Temperature": 30.0,
+      "Relative_Humidity": 70.0,
+      "Rainfall": 100.0,
+      "Wind_Speed": 10.0,
+      "Cloud_Coverage": 4.0,
+      "Water_Level": 0.0
+    },
+    "timestamp": "2026-04-23T11:29:54.015354",
+    "alert": false
+  },
+  {
+    "prediction": 0,
+    "probability": 0.0,
+    "risk_level": "LOW",
+    "risk_color": "#00e676",
+    "flood": false,
+    "city": "Ahmedabad",
+    "features_used": {
+      "Temperature": 30.0,
+      "Relative_Humidity": 70.0,
+      "Rainfall": 100.0,
+      "Wind_Speed": 10.0,
+      "Cloud_Coverage": 4.0,
+      "Water_Level": 0.0
+    },
+    "timestamp": "2026-04-23T11:29:54.635399",
+    "alert": false
+  },
+  {
+    "prediction": 0,
+    "probability": 0.0,
+    "risk_level": "LOW",
+    "risk_color": "#00e676",
+    "flood": false,
+    "city": "Pune",
+    "features_used": {
+      "Temperature": 30.0,
+      "Relative_Humidity": 70.0,
+      "Rainfall": 100.0,
+      "Wind_Speed": 10.0,
+      "Cloud_Coverage": 4.0,
+      "Water_Level": 0.0
+    },
+    "timestamp": "2026-04-23T11:29:55.040889",
+    "alert": false
+  },
+  {
+    "prediction": 0,
+    "probability": 0.0,
+    "risk_level": "LOW",
+    "risk_color": "#00e676",
+    "flood": false,
+    "city": "Jaipur",
+    "features_used": {
+      "Temperature": 30.0,
+      "Relative_Humidity": 70.0,
+      "Rainfall": 100.0,
+      "Wind_Speed": 10.0,
+      "Cloud_Coverage": 4.0,
+      "Water_Level": 0.0
+    },
+    "timestamp": "2026-04-23T11:29:55.428060",
+    "alert": false
+  },
+  {
+    "prediction": 0,
+    "probability": 0.0,
+    "risk_level": "LOW",
+    "risk_color": "#00e676",
+    "flood": false,
+    "city": "Nagpur",
+    "features_used": {
+      "Temperature": 30.0,
+      "Relative_Humidity": 70.0,
+      "Rainfall": 100.0,
+      "Wind_Speed": 10.0,
+      "Cloud_Coverage": 4.0,
+      "Water_Level": 0.0
+    },
+    "timestamp": "2026-04-23T11:29:55.821170",
+    "alert": false
+  },
+  {
+    "prediction": 0,
+    "probability": 0.0,
+    "risk_level": "LOW",
+    "risk_color": "#00e676",
+    "flood": false,
+    "city": "Visakhapatnam",
+    "features_used": {
+      "Temperature": 30.0,
+      "Relative_Humidity": 70.0,
+      "Rainfall": 100.0,
+      "Wind_Speed": 10.0,
+      "Cloud_Coverage": 4.0,
+      "Water_Level": 0.0
+    },
+    "timestamp": "2026-04-23T11:29:56.217598",
+    "alert": false
+  },
+  {
+    "prediction": 0,
+    "probability": 0.0,
+    "risk_level": "LOW",
+    "risk_color": "#00e676",
+    "flood": false,
+    "city": "Thiruvananthapuram",
+    "features_used": {
+      "Temperature": 30.0,
+      "Relative_Humidity": 70.0,
+      "Rainfall": 100.0,
+      "Wind_Speed": 10.0,
+      "Cloud_Coverage": 4.0,
+      "Water_Level": 0.0
+    },
+    "timestamp": "2026-04-23T11:29:56.601560",
+    "alert": false
+  },
+  {
+    "prediction": 0,
+    "probability": 0.0,
+    "risk_level": "LOW",
+    "risk_color": "#00e676",
+    "flood": false,
+    "city": "Coimbatore",
+    "features_used": {
+      "Temperature": 30.0,
+      "Relative_Humidity": 70.0,
+      "Rainfall": 100.0,
+      "Wind_Speed": 10.0,
+      "Cloud_Coverage": 4.0,
+      "Water_Level": 0.0
+    },
+    "timestamp": "2026-04-23T11:29:56.991225",
+    "alert": false
+  },
+  {
+    "prediction": 0,
+    "probability": 0.0,
+    "risk_level": "LOW",
+    "risk_color": "#00e676",
+    "flood": false,
+    "city": "Dehradun",
+    "features_used": {
+      "Temperature": 30.0,
+      "Relative_Humidity": 70.0,
+      "Rainfall": 100.0,
+      "Wind_Speed": 10.0,
+      "Cloud_Coverage": 4.0,
+      "Water_Level": 0.0
+    },
+    "timestamp": "2026-04-23T11:29:57.380001",
+    "alert": false
+  },
+  {
+    "prediction": 0,
+    "probability": 0.0,
+    "risk_level": "LOW",
+    "risk_color": "#00e676",
+    "flood": false,
+    "city": "Ranchi",
+    "features_used": {
+      "Temperature": 30.0,
+      "Relative_Humidity": 70.0,
+      "Rainfall": 100.0,
+      "Wind_Speed": 10.0,
+      "Cloud_Coverage": 4.0,
+      "Water_Level": 0.0
+    },
+    "timestamp": "2026-04-23T11:29:57.774493",
+    "alert": false
+  },
+  {
+    "prediction": 0,
+    "probability": 0.0,
+    "risk_level": "LOW",
+    "risk_color": "#00e676",
+    "flood": false,
+    "city": "Bhubaneswar",
+    "features_used": {
+      "Temperature": 30.0,
+      "Relative_Humidity": 70.0,
+      "Rainfall": 100.0,
+      "Wind_Speed": 10.0,
+      "Cloud_Coverage": 4.0,
+      "Water_Level": 0.0
+    },
+    "timestamp": "2026-04-23T11:29:58.190173",
+    "alert": false
+  },
+  {
+    "prediction": 0,
+    "probability": 0.0,
+    "risk_level": "LOW",
+    "risk_color": "#00e676",
+    "flood": false,
+    "city": "Imphal",
+    "features_used": {
+      "Temperature": 30.0,
+      "Relative_Humidity": 70.0,
+      "Rainfall": 100.0,
+      "Wind_Speed": 10.0,
+      "Cloud_Coverage": 4.0,
+      "Water_Level": 0.0
+    },
+    "timestamp": "2026-04-23T11:29:58.591351",
+    "alert": false
+  },
+  {
+    "prediction": 0,
+    "probability": 0.0,
+    "risk_level": "LOW",
+    "risk_color": "#00e676",
+    "flood": false,
+    "city": "Agartala",
+    "features_used": {
+      "Temperature": 30.0,
+      "Relative_Humidity": 70.0,
+      "Rainfall": 100.0,
+      "Wind_Speed": 10.0,
+      "Cloud_Coverage": 4.0,
+      "Water_Level": 0.0
+    },
+    "timestamp": "2026-04-23T11:29:59.003537",
+    "alert": false
+  },
+  {
+    "prediction": 0,
+    "probability": 0.0,
+    "risk_level": "LOW",
+    "risk_color": "#00e676",
+    "flood": false,
+    "city": "Lucknow",
+    "features_used": {
+      "Temperature": 36.0,
+      "Relative_Humidity": 28.0,
+      "Rainfall": 0.0,
+      "Wind_Speed": 5.0,
+      "Cloud_Coverage": 0.0,
+      "Water_Level": 0.0
+    },
+    "timestamp": "2026-04-23T11:30:06.124335",
+    "alert": false
+  },
+  {
+    "prediction": 0,
+    "probability": 0.0,
+    "risk_level": "LOW",
+    "risk_color": "#00e676",
+    "flood": false,
+    "city": "Lucknow",
+    "features_used": {
+      "Temperature": 39.0,
+      "Relative_Humidity": 20.0,
+      "Rainfall": 0.0,
+      "Wind_Speed": 6.0,
+      "Cloud_Coverage": 0.0,
+      "Water_Level": 0.0
+    },
+    "timestamp": "2026-04-23T11:30:10.662998",
+    "alert": false
+  }
+]

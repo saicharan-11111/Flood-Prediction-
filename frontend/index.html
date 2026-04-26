@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="FloodSense AI - AI-powered flood prediction and early warning system with real-time weather data, IoT sensors, and machine learning.">
+    <title>FloodSense AI — Flood Prediction Dashboard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Animated Background -->
+    <div class="bg-animation">
+        <div class="wave wave1"></div>
+        <div class="wave wave2"></div>
+        <div class="wave wave3"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-brand">
+            <div class="brand-icon">🌊</div>
+            <span class="brand-text">FloodSense <span class="brand-highlight">AI</span></span>
+        </div>
+        <div class="nav-links">
+            <a href="#dashboard" class="nav-link active" data-section="dashboard">Dashboard</a>
+            <a href="#predict" class="nav-link" data-section="predict">Predict</a>
+            <a href="#map" class="nav-link" data-section="map">Map</a>
+            <a href="#iot" class="nav-link" data-section="iot">IoT Live</a>
+            <a href="#history" class="nav-link" data-section="history">History</a>
+        </div>
+        <div class="nav-status">
+            <div class="status-dot" id="statusDot"></div>
+            <span class="status-text" id="statusText">Connecting...</span>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <!-- ═══════════════ DASHBOARD SECTION ═══════════════ -->
+        <section id="dashboard" class="section active">
+            <div class="section-header">
+                <h1>System Overview</h1>
+                <p class="section-subtitle">Real-time flood prediction intelligence</p>
+            </div>
+
+            <!-- Stats Cards -->
+            <div class="stats-grid" id="statsGrid">
+                <div class="stat-card" id="statAccuracy">
+                    <div class="stat-icon">🎯</div>
+                    <div class="stat-info">
+                        <span class="stat-value" id="modelAccuracy">—</span>
+                        <span class="stat-label">Model Accuracy</span>
+                    </div>
+                </div>
+                <div class="stat-card" id="statROC">
+                    <div class="stat-icon">📈</div>
+                    <div class="stat-info">
+                        <span class="stat-value" id="modelROC">—</span>
+                        <span class="stat-label">ROC-AUC Score</span>
+                    </div>
+                </div>
+                <div class="stat-card" id="statPredictions">
+                    <div class="stat-icon">🔮</div>
+                    <div class="stat-info">
+                        <span class="stat-value" id="totalPredictions">0</span>
+                        <span class="stat-label">Total Predictions</span>
+                    </div>
+                </div>
+                <div class="stat-card alert-card" id="statAlerts">
+                    <div class="stat-icon">🚨</div>
+                    <div class="stat-info">
+                        <span class="stat-value" id="activeAlerts">0</span>
+                        <span class="stat-label">Active Alerts</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Feature Importance Chart -->
+            <div class="card" id="featureCard">
+                <div class="card-header">
+                    <h2>Feature Importance</h2>
+                    <span class="card-badge">ML Insights</span>
+                </div>
+                <div class="feature-chart" id="featureChart">
+                    <div class="chart-loading">Loading model data...</div>
+                </div>
+            </div>
+
+            <!-- Recent Activity -->
+            <div class="card" id="recentCard">
+                <div class="card-header">
+                    <h2>Recent Predictions</h2>
+                    <span class="card-badge">Live Feed</span>
+                </div>
+                <div class="recent-list" id="recentList">
+                    <div class="empty-state">No predictions yet. Go to Predict tab to start.</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ═══════════════ PREDICT SECTION ═══════════════ -->
+        <section id="predict" class="section">
+            <div class="section-header">
+                <h1>Flood Prediction</h1>
+                <p class="section-subtitle">Enter parameters or fetch live weather data</p>
+            </div>
+
+            <div class="predict-layout">
+                <!-- Input Panel -->
+                <div class="card predict-inputs">
+                    <div class="card-header">
+                        <h2>Input Parameters</h2>
+                    </div>
+
+                    <!-- City Selection -->
+                    <div class="input-group">
+                        <label>City</label>
+                        <div class="city-row">
+                            <select id="citySelect" class="select-input">
+                                <option value="Mumbai">Mumbai</option>
+                                <option value="Chennai">Chennai</option>
+                                <option value="Kolkata">Kolkata</option>
+                                <option value="Patna">Patna</option>
+                                <option value="Guwahati">Guwahati</option>
+                                <option value="Hyderabad">Hyderabad</option>
+                                <option value="Kochi">Kochi</option>
+                                <option value="Lucknow">Lucknow</option>
+                                <option value="Bhopal">Bhopal</option>
+                                <option value="Jaipur">Jaipur</option>
+                                <option value="Delhi">Delhi</option>
+                                <option value="Bengaluru">Bengaluru</option>
+                                <option value="Pune">Pune</option>
+                                <option value="Ahmedabad">Ahmedabad</option>
+                                <option value="Surat">Surat</option>
+                            </select>
+                            <button class="btn btn-weather" id="fetchWeatherBtn" onclick="fetchWeather()">
+                                🌤️ Fetch Weather
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Feature Sliders (6 features matching ML model v2.0) -->
+                    <div class="sliders-grid">
+                        <div class="slider-group">
+                            <label>🌡️ Temperature <span class="slider-value" id="temperatureVal">30°C</span></label>
+                            <input type="range" id="temperature" min="15" max="45" value="30" step="0.5" oninput="updateSlider('temperature', '°C')">
+                        </div>
+                        <div class="slider-group">
+                            <label>💧 Humidity <span class="slider-value" id="humidityVal">70%</span></label>
+                            <input type="range" id="humidity" min="20" max="100" value="70" step="1" oninput="updateSlider('humidity', '%')">
+                        </div>
+                        <div class="slider-group">
+                            <label>🌧️ Rainfall <span class="slider-value" id="rainfallVal">100 mm</span></label>
+                            <input type="range" id="rainfall" min="0" max="800" value="100" step="5" oninput="updateSlider('rainfall', ' mm')">
+                        </div>
+                        <div class="slider-group">
+                            <label>💨 Wind Speed <span class="slider-value" id="windSpeedVal">10 km/h</span></label>
+                            <input type="range" id="windSpeed" min="0" max="50" value="10" step="0.5" oninput="updateSlider('windSpeed', ' km/h')">
+                        </div>
+                        <div class="slider-group">
+                            <label>☁️ Cloud Coverage <span class="slider-value" id="cloudCoverageVal">4 oktas</span></label>
+                            <input type="range" id="cloudCoverage" min="0" max="8" value="4" step="0.5" oninput="updateSlider('cloudCoverage', ' oktas')">
+                        </div>
+                        <div class="slider-group">
+                            <label>📏 Water Level <span class="slider-value" id="waterLevelVal">0 cm</span></label>
+                            <input type="range" id="waterLevel" min="0" max="200" value="0" step="1" oninput="updateSlider('waterLevel', ' cm')">
+                        </div>
+                    </div>
+
+                    <button class="btn btn-predict" id="predictBtn" onclick="runPrediction()">
+                        <span class="btn-icon">🔮</span> Run Prediction
+                    </button>
+                </div>
+
+                <!-- Result Panel -->
+                <div class="card predict-result" id="predictResult">
+                    <div class="card-header">
+                        <h2>Prediction Result</h2>
+                    </div>
+                    <div class="result-content" id="resultContent">
+                        <div class="empty-state">
+                            <div class="empty-icon">🌊</div>
+                            <p>Configure parameters and click<br><strong>Run Prediction</strong> to see results</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ═══════════════ MAP SECTION ═══════════════ -->
+        <section id="map" class="section">
+            <div class="section-header">
+                <h1>Flood Risk Map</h1>
+                <p class="section-subtitle">Geographic flood risk visualization</p>
+            </div>
+            <div class="card map-card">
+                <div class="card-header">
+                    <h2>Monitored Cities</h2>
+                    <button class="btn btn-sm" onclick="refreshMap()">🔄 Refresh</button>
+                </div>
+                <div id="floodMap" class="flood-map"></div>
+                <div class="map-legend">
+                    <span class="legend-item"><span class="legend-dot" style="background:#00e676"></span> Low Risk</span>
+                    <span class="legend-item"><span class="legend-dot" style="background:#ffd600"></span> Medium Risk</span>
+                    <span class="legend-item"><span class="legend-dot" style="background:#ff9100"></span> High Risk</span>
+                    <span class="legend-item"><span class="legend-dot" style="background:#ff1744"></span> Critical</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- ═══════════════ IOT SECTION ═══════════════ -->
+        <section id="iot" class="section">
+            <div class="section-header">
+                <h1>IoT Live Monitor</h1>
+                <p class="section-subtitle">Real-time sensor data from ESP32</p>
+            </div>
+
+            <div class="iot-grid">
+                <div class="card iot-card">
+                    <div class="iot-icon">📏</div>
+                    <div class="iot-value" id="iotWaterLevel">—</div>
+                    <div class="iot-label">Water Level</div>
+                    <div class="iot-unit">cm</div>
+                </div>
+                <div class="card iot-card">
+                    <div class="iot-icon">🌡️</div>
+                    <div class="iot-value" id="iotTemperature">—</div>
+                    <div class="iot-label">Temperature</div>
+                    <div class="iot-unit">°C</div>
+                </div>
+                <div class="card iot-card">
+                    <div class="iot-icon">💧</div>
+                    <div class="iot-value" id="iotHumidity">—</div>
+                    <div class="iot-label">Humidity</div>
+                    <div class="iot-unit">%</div>
+                </div>
+                <div class="card iot-card">
+                    <div class="iot-icon">🌧️</div>
+                    <div class="iot-value" id="iotRain">—</div>
+                    <div class="iot-label">Rain Intensity</div>
+                    <div class="iot-unit">%</div>
+                </div>
+            </div>
+
+            <!-- ML Prediction Result from Sensor Data -->
+            <div class="card" id="iotPredictionCard">
+                <div class="card-header">
+                    <h2>🤖 ML Flood Prediction</h2>
+                    <span class="card-badge live-badge">● AI LIVE</span>
+                </div>
+                <div class="iot-prediction-content" id="iotPredictionContent">
+                    <div class="empty-state">
+                        <div class="empty-icon">🔮</div>
+                        <p>Waiting for sensor data...<br><small>ML model will predict flood risk from ESP32 readings</small></p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card" id="sensorChartCard">
+                <div class="card-header">
+                    <h2>Sensor History</h2>
+                    <span class="card-badge live-badge">● LIVE</span>
+                </div>
+                <canvas id="sensorChart" width="800" height="300"></canvas>
+            </div>
+        </section>
+
+        <!-- ═══════════════ HISTORY SECTION ═══════════════ -->
+        <section id="history" class="section">
+            <div class="section-header">
+                <h1>Prediction History</h1>
+                <p class="section-subtitle">Past predictions and risk trends</p>
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <h2>All Predictions</h2>
+                    <button class="btn btn-sm" onclick="loadHistory()">🔄 Refresh</button>
+                </div>
+                <div class="history-table-wrapper">
+                    <table class="history-table" id="historyTable">
+                        <thead>
+                            <tr>
+                                <th>Time</th>
+                                <th>City</th>
+                                <th>Probability</th>
+                                <th>Risk Level</th>
+                                <th>Rainfall</th>
+                                <th>Humidity</th>
+                            </tr>
+                        </thead>
+                        <tbody id="historyBody">
+                            <tr><td colspan="6" class="empty-state">No history available</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Alert Modal -->
+    <div class="alert-modal" id="alertModal">
+        <div class="alert-modal-content">
+            <div class="alert-modal-icon">⚠️</div>
+            <h2 class="alert-modal-title" id="alertTitle">Flood Warning!</h2>
+            <p class="alert-modal-text" id="alertText"></p>
+            <button class="btn btn-alert-close" onclick="closeAlert()">Acknowledge</button>
+        </div>
+    </div>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
